@@ -17,7 +17,7 @@ public class HolaMundo {
         // TODO code application logic here
         //mi primer proyecto
         
-        Estudiante a1= new Estudiante();
+   Estudiante a1= new Estudiante();
         a1.nombre="Melanie";
         a1.apellido="Zavala";
         a1.cedula=11111;
@@ -25,26 +25,28 @@ public class HolaMundo {
         a1.imprimir();
         
          Estudiante a2= new Estudiante();
-        a2.nombre="Juan";
-        a2.apellido="Torres";
-        a2.cedula=222222;
+        a2.setNombre("Alicia");
+        a2.setApellido("Torres");
+        a2.setCedula(88888888);
         
-        a2.imprimir();
+       a2.imprimir();
         
-         Estudiante a3= new Estudiante();
-        a3.nombre="Juan";
-        a3.apellido="Torres";
-        a3.cedula=222222;
-        
+        Estudiante a3= new Estudiante("Juan","Sanches");
+        a3.nombre="Juan Luis";
+        a3.cedula=99999;
         a3.imprimir();
         
-        Maestro m1=new Maestro();
+        Estudiante a4= new Estudiante("Pamela","Almeida",1234567);
+        a4.imprimir();
+        
+        
+        /*Maestro m1=new Maestro();
         m1.nombre="Mario";
         m1.telefono="09999999";
         
         m1.imprimirNombre();
         m1.imprimir();  
-        
+         */
         
     }
     
